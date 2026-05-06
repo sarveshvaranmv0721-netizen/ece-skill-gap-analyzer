@@ -1,0 +1,37 @@
+{
+  "Embedded Systems": {
+    "skills": ["C Programming", "Debugging", "Sensor Interfacing"],
+    "questions": [
+      {
+        "question": "What is a microcontroller?",
+        "type": "concept",
+        "options": ["CPU", "Small computer", "Sensor", "Battery"],
+        "answer": "Small computer"
+      },
+      {
+        "question": "Predict output of loop",
+        "type": "logic",
+        "options": ["1", "2", "3", "4"],
+        "answer": "2"
+      },
+      {
+        "question": "Fix sensor error",
+        "type": "practical",
+        "options": ["Reconnect", "Ignore", "Restart", "Delete"],
+        "answer": "Reconnect"
+      }
+    ],
+    "resources": [
+      {
+        "title": "Embedded Systems Basics",
+        "link": "https://coursera.org",
+        "reason": "Improve fundamentals"
+      }
+    ],
+    "tasks": {
+      "Beginner": ["Blink LED"],
+      "Intermediate": ["Temperature Monitoring"],
+      "Advanced": ["Smart Home System"]
+    }
+  }
+}
